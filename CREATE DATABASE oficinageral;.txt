@@ -1,0 +1,32 @@
+CREATE DATABASE oficinageral;
+
+USE oficinageral;
+
+CREATE TABLE tabelaCadastroCarros (
+    idCarro INT AUTO_INCREMENT PRIMARY KEY,
+    marcaCarro VARCHAR(100),
+    placaCarro VARCHAR(20),
+    proprietarioCarro VARCHAR(100)
+);
+
+INSERT INTO tabelaCadastroCarros
+(marcaCarro, placaCarro, proprietarioCarro)
+VALUES
+('Volkswagen', 'ABC1D23', 'João Silva');
+
+SELECT * FROM tabelaCadastroCarros;
+
+UPDATE tabelaCadastroCarros
+SET marcaCarro = 'Toyota',
+    placaCarro = 'XYZ9A99',
+    proprietarioCarro = 'Maria Silva'
+WHERE idCarro = 1;
+
+SELECT * FROM tabelaCadastroCarros;
+
+DELETE FROM tabelaCadastroCarros
+WHERE idCarro = 1;
+
+SELECT * FROM tabelaCadastroCarros;
+
+SELECT * FROM tabelaCadastroCarros;
