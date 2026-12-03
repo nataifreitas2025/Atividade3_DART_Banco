@@ -30,3 +30,36 @@ WHERE idCarro = 1;
 SELECT * FROM tabelaCadastroCarros;
 
 SELECT * FROM tabelaCadastroCarros;
+
+CREATE TABLE tabelacadastrocliente (
+    idCliente INT AUTO_INCREMENT PRIMARY KEY,
+    nomeCliente VARCHAR(100) NOT NULL,
+    telefoneCliente VARCHAR(20),
+    emailCliente VARCHAR(100)
+);
+
+DESCRIBE tabelacadastrocliente;
+
+CREATE TABLE tableestoquecarros (
+    idEstoque INT AUTO_INCREMENT PRIMARY KEY,
+    marcaCarro VARCHAR(100) NOT NULL,
+    modeloCarro VARCHAR(100) NOT NULL,
+    anoCarro INT,
+    quantidadeCarro INT NOT NULL
+);
+
+describe tableestoquecarros;
+
+INSERT INTO tabelacadastrocliente
+(nomeCliente, telefoneCliente, emailCliente)
+VALUES
+('João Silva', '31999999999', 'joao@email.com');
+
+select * FROM tabelacadastrocliente;
+
+INSERT INTO tableestoquecarros
+(marcaCarro, modeloCarro, anoCarro, quantidadeCarro)
+VALUES
+('Toyota', 'Corolla', 2025, 3);
+
+select * from tableestoquecarros;
